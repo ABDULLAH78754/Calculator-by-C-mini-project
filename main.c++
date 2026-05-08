@@ -47,8 +47,7 @@ int main()
         else
         {
             cout << "Invalid operator. Please enter a valid operator." << endl;
-        }
-
-        
+        } 
     }
+    return 0;
 }
