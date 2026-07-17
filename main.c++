@@ -39,8 +39,15 @@ int main()
                 result *= num2;
                 break;
             case '/':
-                result /= num2;
-                break;
+                if (num2 == 0){
+                    cout<<"Division by zero is mathmatically undefined"<<endl;
+                    break;
+                }
+                else{
+                    result /= num2;
+                    break;
+                }
+                
             }
 
         }
